@@ -1,0 +1,17 @@
+{
+    "manifest_version": 3,
+    "name": "Remove aules Force Download",
+    "description": "Automatically removes forcedownload=1 from PDF links",
+    "version": "1.0",
+    "content_scripts": [
+        {
+            "matches": [
+                "https://aules.edu.gva.es/*"
+            ],
+            "js": [
+                "content.js"
+            ],
+            "run_at": "document_idle"
+        }
+    ]
+}
